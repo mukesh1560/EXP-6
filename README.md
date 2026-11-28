@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="899" height="1599" alt="WhatsApp Image 2026-11-28 at 16 22 39" src="https://github.com/user-attachments/assets/9cad4b1e-3ff9-4214-be39-bea431a5aa26" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -64,43 +65,42 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### B. Negative displacement of core
 
+<img width="749" height="420" alt="530224123-608c9412-ea91-4ed5-9f21-2cde3af2bc56" src="https://github.com/user-attachments/assets/8d3426de-d829-4787-a8a5-b8d9f0d94bd5" />
 
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
-## OBSERVATION TABLE
-
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+## OBSERVATION TABL
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+|--------|--------------------|-----------------------|
+|   1    |        +1          |         0.25          |
+|   2    |        +2          |         0.50          |
+|   3    |        +3          |         0.75          |
+|   4    |        +4          |         1.00          |
+|   5    |        +5          |         1.25          |
+|   6    |        +6          |         1.50          |
+|   7    |        +7          |         1.75          |
+|   8    |        +8          |         2.00          |
+|   9    |        +9          |         2.25          |
+|  10    |       +10          |         2.50          |
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+|--------|--------------------|-----------------------|
+|   1    |        -1          |         0.25          |
+|   2    |        -2          |         0.50          |
+|   3    |        -3          |         0.75          |
+|   4    |        -4          |         1.00          |
+|   5    |        -5          |         1.25          |
+|   6    |        -6          |         1.50          |
+|   7    |        -7          |         1.75          |
+|   8    |        -8          |         2.00          |
+|   9    |        -9          |         2.25          |
+|  10    |       -10          |         2.50          |
 
 ## FORMULA
 
